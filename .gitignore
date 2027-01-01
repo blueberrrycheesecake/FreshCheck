@@ -1,0 +1,43 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+data/raw/
+results/private/
+
+# Environment and editor files
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Generated files
+*.log
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+requirements-current.txt
+
+# Project data
+data/raw/
+results/private/
+
+# OS
+.DS_Store
